@@ -35,3 +35,9 @@ Risk management and communication are continuous across all phases. Risks are ca
   Retrospective structure, facilitation model, and action-tracking practices for sustained improvement.
 - [OctoAcme Personas](./octoacme-roles-and-personas.md)  
   Role definitions, responsibilities, goals, and communication patterns for core project personas.
+- [OctoAcme — Decision Log Template](./octoacme-decision-log.md)  
+  Template and checklist for capturing key project decisions, context, and ownership to avoid context loss.
+- [OctoAcme — Meeting Cadence & Agenda Templates](./octoacme-meeting-cadence.md)  
+  Recurring ceremony overview, time boxes, reusable agenda templates, and meeting hygiene checklist.
+- [OctoAcme — Documentation Quality Checklist](./octoacme-documentation-quality-checklist.md)  
+  Repeatable checklist for assessing and maintaining documentation quality; includes a quarterly audit process.
